@@ -13,8 +13,8 @@
   "iot_class": "local_push",
   "issue_tracker": "https://github.com/FezVrasta/growatt-datalogger/issues",
   "requirements": [
-    "growatt-protocol==0.8.0"
+    "growatt-protocol @ git+https://github.com/mbenedettini/growatt-datalogger.git@a87b0331ff7a4cfee900446c72fc2b99ef0df935#subdirectory=packages/growatt-protocol"
   ],
   "single_config_entry": true,
-  "version": "0.10.1"
+  "version": "0.10.1+spfenergy.1"
 }
