@@ -16,5 +16,5 @@
     "growatt-protocol @ git+https://github.com/mbenedettini/growatt-datalogger.git@a87b0331ff7a4cfee900446c72fc2b99ef0df935#subdirectory=packages/growatt-protocol"
   ],
   "single_config_entry": true,
-  "version": "0.10.1+acinput.1"
+  "version": "0.10.1+spfenergy.1"
 }

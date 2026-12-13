@@ -241,6 +241,13 @@ report a 0-based block whose registers mean something entirely different, and th
 be told apart from the record alone. Off-grid SPF models, and some SPH models behind a
 ShineWiFi-S, are the ones affected — they need the `offgrid` profile.
 
+On `offgrid`, this fork reports `ac_input_power` (W) and estimates AC input energy
+as AC bypass (64–67) plus AC charging (56–59) from the same live upload. Use
+`energy_to_user_total` (kWh) for grid consumption in the Energy dashboard when
+the grid is the only AC source. `energy_to_user_today` follows the inverter's day.
+This interpretation was tested on an SPF 5000 ES without PV; verify the counters
+before using it on other models or with solar. Generator input also counts as AC.
+
 Home Assistant raises a repair notice when it cannot identify an inverter. To fix it, or to
 override the choice at any time, open the integration's options and choose **Inverter
 profiles**. Each inverter that has reported in gets a dropdown; leave it on *Detect
